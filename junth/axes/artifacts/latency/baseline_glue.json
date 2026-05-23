@@ -1,0 +1,10 @@
+{
+    "dataset": [
+        "SST-2",
+        "MNLI"
+    ],
+    "delta_acc_sst2": 0.0040000000000000036,
+    "delta_acc_mnli": 0.0014999999999999458,
+    "theorem_6_1_convergence": 0.0068,
+    "status": "PASS"
+}

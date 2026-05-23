@@ -1,0 +1,64 @@
+{
+    "M_to_P": {
+        "model": "Flush+Reload cache hit rate",
+        "value_pct": 25.49,
+        "params": {
+            "k": 2.3,
+            "occ_base": 0.45,
+            "occ_opt": 0.72
+        }
+    },
+    "L_to_P": {
+        "model": "Dummy cycle predictability",
+        "value_pct": 125.0,
+        "params": {
+            "n_dummy_base": 8,
+            "n_dummy_opt": 3
+        }
+    },
+    "E_to_P": {
+        "model": "DVFS V^2/N_thermal SNR",
+        "value_pct": 33.06,
+        "params": {
+            "V_base": 1.1,
+            "V_opt": 0.9
+        }
+    },
+    "A_to_P": {
+        "model": "Orthogonal (L4-L7 networking)",
+        "value_pct": 0.0
+    },
+    "M_to_A": {
+        "model": "M/M/1 ringbuf queueing",
+        "value_pct": 101.19,
+        "params": {
+            "rho_base": 0.35,
+            "rho_opt": 0.52,
+            "mu": 36764.71
+        }
+    },
+    "L_to_A": {
+        "model": "Preemption frequency reduction",
+        "value_pct": 300.0,
+        "params": {
+            "f_base": 1000.0,
+            "f_opt": 250.0
+        }
+    },
+    "E_to_A": {
+        "model": "DVFS clock frequency scaling",
+        "value_pct": 50.0,
+        "params": {
+            "f_base_GHz": 1.5,
+            "f_opt_GHz": 1.0
+        }
+    },
+    "P_to_A": {
+        "model": "ISW masking CPU budget",
+        "value_pct": 45.0,
+        "params": {
+            "crypto_frac": 0.15,
+            "masking_factor": 4
+        }
+    }
+}

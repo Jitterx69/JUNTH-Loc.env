@@ -1,0 +1,7 @@
+{
+    "target_fpga": "xc7a100tcsg324-1",
+    "LUT_base": 24512,
+    "FF_base": 18450,
+    "synthesis_strategy": "Performance_ExplorePostRoutePhysOpt",
+    "domain_isolation_passed": true
+}

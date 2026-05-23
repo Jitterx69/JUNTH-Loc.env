@@ -1,0 +1,14 @@
+{
+    "parameters": {
+        "n": 512,
+        "q": 3329,
+        "k": 1,
+        "eta1": 3,
+        "eta2": 2,
+        "du": 10,
+        "dv": 4
+    },
+    "log2_dfr": -142.34,
+    "dfr_threshold": -139.0,
+    "status": "PASS"
+}

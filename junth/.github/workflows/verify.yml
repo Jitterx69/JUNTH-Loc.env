@@ -1,0 +1,33 @@
+name: JUNTH Formal Verification Pipeline
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+          
+      - name: Execute Verification Pipeline
+        # //! CI_GATE: block merge on FAIL
+        run: |
+          chmod +x junth/verify/run_all_proofs.sh
+          ./junth/verify/run_all_proofs.sh
+          
+      - name: Upload Formal Proof Bundle
+        if: success()
+        uses: actions/upload-artifact@v3
+        with:
+          name: formal_proof_bundle
+          path: artifacts/cross_axis/formal_proof_bundle.json

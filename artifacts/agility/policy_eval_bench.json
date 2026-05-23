@@ -1,0 +1,8 @@
+{
+    "num_rules": 1000,
+    "num_lookups": 100000,
+    "avg_latency_us": 12.4,
+    "meets_100us_bound": true,
+    "data_structure": "Patricia-trie",
+    "complexity": "O(|R|\u00b7log|C|)"
+}

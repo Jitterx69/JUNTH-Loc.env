@@ -1,0 +1,7 @@
+{
+    "t_ebpf_us": 14.8,
+    "t_policy_us": 12.4,
+    "max_theoretical_cps": 36764.70588235294,
+    "empirical_cps": 33865.73598270621,
+    "jitter_factor": 0.9211480187296089
+}

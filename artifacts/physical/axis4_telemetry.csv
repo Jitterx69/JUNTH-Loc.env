@@ -1,0 +1,2 @@
+platform,axis,config,run_idx,seed,max_tvla,lut_overhead_pct,ff_overhead_pct,throughput_ops_s,DRI_P,d_shares,d_gadget,eta_iso
+sim_Artix7,PhysicalSecurity,nsga2_knee,0,0xDEADBEEF+0,4.25,48.0,32.0,985.0,1.0,1,2,0.85

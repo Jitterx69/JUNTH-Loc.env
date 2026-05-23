@@ -1,0 +1,8 @@
+{
+    "master_seed": "0xdeadbeef",
+    "executions_compared": 2,
+    "hash_digest": "0633fad58feaf2feb605f5051e378beb36a3852a1183271c5c26a8a42ba19d2f",
+    "reproducible": true,
+    "runs_per_config": 30,
+    "total_configs": 11
+}

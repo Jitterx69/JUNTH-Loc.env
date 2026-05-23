@@ -1,0 +1,6 @@
+FROM base AS k8s
+RUN apt-get update && apt-get install -y \
+    golang-1.22 libbpf-dev linux-tools-common \
+    && rm -rf /var/lib/apt/lists/*
+RUN curl -sfL https://get.k3s.io | sh -s - --disable traefik
+ENV PATH="/usr/local/go/bin:${PATH}"

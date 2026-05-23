@@ -1,0 +1,9 @@
+{
+    "theorem": "6.1 (Layer-wise Accuracy Preservation)",
+    "model_topology": "BERT-base (D=12)",
+    "B_post": 2925.2724694975,
+    "delta_approx": 0.0005,
+    "delta_acc": 0.0084,
+    "threshold": 0.01,
+    "status": "PASS"
+}

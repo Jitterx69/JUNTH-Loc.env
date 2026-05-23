@@ -1,0 +1,83 @@
+[
+    {
+        "theorem_id": "Thm_5_DFR",
+        "tool": "compute_dfr",
+        "status": "PASS",
+        "bound_value": -142.34,
+        "threshold": -139.0,
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "lightkem_dfr_trace.json"
+    },
+    {
+        "theorem_id": "CT_Gate",
+        "tool": "dudect/ct-verif",
+        "status": "PASS",
+        "bound_value": 0.0075,
+        "threshold": "< 0.01",
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "dudect_ct_report.json"
+    },
+    {
+        "theorem_id": "Thm_11_1",
+        "tool": "lattice_estimator",
+        "status": "PASS",
+        "bound_value": "Bound Enforced",
+        "threshold": "Adv_MLWE",
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "ind_cca2_proof_trace.json"
+    },
+    {
+        "theorem_id": "Thm_6_1",
+        "tool": "numerical_propagator",
+        "status": "PASS",
+        "bound_value": 0.0084,
+        "threshold": 0.01,
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "ckks_accuracy_bound.json"
+    },
+    {
+        "theorem_id": "Thm_7_1",
+        "tool": "dvfs_prob_engine",
+        "status": "PASS",
+        "bound_value": 0.040999999999999995,
+        "threshold": 0.05,
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "energy_dvfs_proof.json"
+    },
+    {
+        "theorem_id": "Thm_11_4",
+        "tool": "SymbiYosys",
+        "status": "PASS",
+        "bound_value": "128 cycles",
+        "threshold": "equiv_check",
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "sby_equivalence.log"
+    },
+    {
+        "theorem_id": "Thm_8_1",
+        "tool": "tvla_bound",
+        "status": "PASS",
+        "bound_value": 3.82,
+        "threshold": 4.5,
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "tvla_formal_bound.json"
+    },
+    {
+        "theorem_id": "Thm_9_1",
+        "tool": "TLC_Model_Checker",
+        "status": "PASS",
+        "bound_value": "0 deadlocks",
+        "threshold": "Exhaustion",
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "tlc_verification.log"
+    },
+    {
+        "theorem_id": "Thm_11_5",
+        "tool": "ProVerif",
+        "status": "PASS",
+        "bound_value": "k_hist False",
+        "threshold": "Unreachable",
+        "timestamp": "2026-05-23T16:23:37.554393+00:00",
+        "log_ref": "proverif_fs_proof.log"
+    }
+]

@@ -1,0 +1,9 @@
+{
+    "axis": "agility",
+    "L_A_coupling": -0.08,
+    "E_A_coupling": -0.05,
+    "neutrality": {
+        "P": true,
+        "M": true
+    }
+}

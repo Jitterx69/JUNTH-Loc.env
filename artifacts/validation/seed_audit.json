@@ -1,0 +1,15 @@
+{
+    "MASTER_SEED": "0xDEADBEEF",
+    "trng_isolated": true,
+    "entropy_source": "Deterministic PRNG per Junth \u00a70.5",
+    "nodes_verified": [
+        "ATmega328P",
+        "STM32F4",
+        "Artix7",
+        "RPi4",
+        "A100",
+        "k3s_cluster"
+    ],
+    "bleed_detected": false,
+    "status": "PASS"
+}

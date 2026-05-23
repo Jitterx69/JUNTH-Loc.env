@@ -1,0 +1,30 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: junth-agility
+  labels:
+    # //! MESH_INJECT: istio 1.28 sidecar
+    istio-injection: enabled
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cryptoagile-control-plane
+  namespace: junth-agility
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: cryptoagile-cp
+  template:
+    metadata:
+      labels:
+        app: cryptoagile-cp
+    spec:
+      containers:
+      - name: policy-engine
+        image: junth/policy-engine:v1.0
+        env:
+        - name: MASTER_SEED
+          # //! DETERMINISTIC_SEED: MASTER_SEED + idx
+          value: "0xCAFEBABEDEADBEEF"

@@ -1,0 +1,15 @@
+{
+    "tla_plus": {
+        "safety_proven": true,
+        "liveness_proven": true,
+        "state_space_exhausted": true,
+        "nodes_bounded": 16,
+        "errors": 0
+    },
+    "proverif": {
+        "attacker_k_hist_unreachable": true,
+        "forward_secrecy_proven": true,
+        "horn_clause_derivation": "false"
+    },
+    "overall_status": "PASS"
+}

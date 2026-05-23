@@ -1,0 +1,6 @@
+{
+    "traces_analyzed": 1000000,
+    "leakage_variance_pct": 0.0075,
+    "constant_time_status": "PASS",
+    "branch_target": "implicit-rejection"
+}

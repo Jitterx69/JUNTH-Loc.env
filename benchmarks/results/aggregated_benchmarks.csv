@@ -1,0 +1,11 @@
+config_id,memory_kb_mean,memory_kb_ci95,latency_ms_mean,latency_ms_ci95,drpqc_score,dri,is_pareto_optimal,platform,security_bits
+baseline_kyber512,23.9,1.2,14.8,0.7,32.1,0.2,False,Heterogeneous,128
+baseline_dilithium,32.0,1.5,9.5,0.4,45.0,0.4,False,Heterogeneous,128
+proto_no_ntt,18.5,0.9,18.4,0.8,55.0,0.6,False,STM32F4,128
+proto_dvfs_aggro,2.0,0.1,24.5,1.2,65.0,0.6,False,ATmega328P,128
+proto_fastboot,45.0,2.1,5.2,0.3,70.0,0.8,False,RPi4,128
+proto_masked_only,48.0,2.5,45.0,2.0,30.0,0.2,False,Artix7,128
+coopt_junth_full,2.0,0.1,5.5,0.2,91.2,1.0,True,Unified,128
+coopt_junth_balanced,4.0,0.2,4.8,0.2,88.0,0.8,True,Unified,128
+coopt_junth_speed,8.0,0.4,4.2,0.15,85.0,0.8,True,Unified,128
+coopt_junth_mem,1.5,0.08,8.5,0.4,86.0,0.8,True,Unified,128

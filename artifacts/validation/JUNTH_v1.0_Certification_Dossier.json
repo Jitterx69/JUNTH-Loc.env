@@ -1,0 +1,15 @@
+{
+    "version": "v1.0",
+    "status": "JUNTH_v1.0_COMPLIANT",
+    "DRI": 1.0,
+    "conjuctive_vector": [
+        1,
+        1,
+        1,
+        1,
+        1
+    ],
+    "proofs_verified": 9,
+    "seal_hash": "920599a79f097ebd4cca0549f50b33d2df8306aba5babdad59dad405b8ff25ad28c2bbc7a3159f665deb825636951c35da6c36406e7c2989776b1c205e51f80f",
+    "timestamp": "2026-05-23T00:00:00Z"
+}

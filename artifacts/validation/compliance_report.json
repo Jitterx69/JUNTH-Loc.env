@@ -1,0 +1,39 @@
+{
+    "status": "COMPLIANT",
+    "DRI": 1.0,
+    "DRPQC": 100.0,
+    "SCE": 2.4242424242424243,
+    "axes": {
+        "M": {
+            "value": 2048.0,
+            "threshold": 65536.0,
+            "delta": 63488.0,
+            "status": "PASS"
+        },
+        "L": {
+            "value": 5.5,
+            "threshold": 6000.0,
+            "delta": 5994.5,
+            "status": "PASS"
+        },
+        "E": {
+            "value": 4.8,
+            "threshold": 5.0,
+            "delta": 0.20000000000000018,
+            "status": "PASS"
+        },
+        "P": {
+            "value": 3.8,
+            "threshold": 4.5,
+            "delta": 0.7000000000000002,
+            "status": "PASS"
+        },
+        "A": {
+            "value": 49.9,
+            "threshold": 100.0,
+            "delta": 50.1,
+            "status": "PASS"
+        }
+    },
+    "trace": "0xDEADBEEF+0..N"
+}

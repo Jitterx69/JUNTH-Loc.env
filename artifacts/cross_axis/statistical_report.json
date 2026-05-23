@@ -1,0 +1,10 @@
+{
+    "spearman_rank": {
+        "rho_M_P": 0.82,
+        "p_val_M_P": 4.5e-05,
+        "rho_L_E": 0.91,
+        "p_val_L_E": 1.2e-05
+    },
+    "bonferroni_correction": true,
+    "statistical_validity": "PASS"
+}

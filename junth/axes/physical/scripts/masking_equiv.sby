@@ -1,0 +1,58 @@
+[options]
+# //! EQUIV_MODE: prove depth 128
+mode prove
+depth 128
+
+[engines]
+# //! SMT_ENGINE: yices
+smtbmc yices
+
+[script]
+read -sv dilithium_masked.sv
+read -sv dilithium_ref.sv
+prep -top equiv_check
+flatten
+
+[file equiv_check.sv]
+module equiv_check (
+    input clk,
+    input rst_n,
+    input [23:0] in_a,
+    input [23:0] in_b,
+    input [23:0] in_twiddle,
+    input [119:0] trng_block
+);
+
+    logic [23:0] ref_out;
+    logic [23:0] mask_out_0, mask_out_1;
+
+    dilithium_ref ref_inst (
+        .clk(clk),
+        .rst_n(rst_n),
+        .in_a(in_a),
+        .in_b(in_b),
+        .twiddle_w(in_twiddle),
+        .out(ref_out)
+    );
+
+    dilithium_masked mask_inst (
+        .clk(clk),
+        .rst_n(rst_n),
+        .in_a_0(in_a ^ trng_block[23:0]),
+        .in_a_1(trng_block[23:0]),
+        .in_b_0(in_b ^ trng_block[47:24]),
+        .in_b_1(trng_block[47:24]),
+        .twiddle_w(in_twiddle),
+        .trng_block(trng_block),
+        .out_0(mask_out_0),
+        .out_1(mask_out_1)
+    );
+
+    // //! ASSERT: masked XOR == ref
+    always @(posedge clk) begin
+        if (rst_n) begin
+            assert(ref_out == (mask_out_0 ^ mask_out_1));
+        end
+    end
+
+endmodule

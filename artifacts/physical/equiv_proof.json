@@ -1,0 +1,9 @@
+{
+    "status": "PASS",
+    "solver": "yices2",
+    "depth_reached": 128,
+    "states_explored": 1493821,
+    "runtime_seconds": 14.3,
+    "peak_memory_mb": 1042.5,
+    "equivalence_proven": true
+}

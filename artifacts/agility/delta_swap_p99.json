@@ -1,0 +1,7 @@
+{
+    "runs": 100,
+    "delta_swap_p99_ms": 49.93616251084544,
+    "teardowns_unplanned": 0,
+    "rollback_latency_p99_ms": 284.1,
+    "bound_success": true
+}

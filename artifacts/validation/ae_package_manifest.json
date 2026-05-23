@@ -1,0 +1,7 @@
+{
+    "package_name": "junth_v1.0_ae_package.tar.gz",
+    "sha256": "f42f396eefd2596f3832c477288285c6fc8ca23bb866156a78b6df519bfae4fe",
+    "contents": "artifacts junth/verify junth/validation",
+    "badge_criteria": ["Available", "Functional", "Reproduced", "Reusable"],
+    "deterministic_sort": true
+}

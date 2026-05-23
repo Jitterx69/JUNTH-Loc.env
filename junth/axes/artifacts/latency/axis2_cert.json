@@ -1,0 +1,9 @@
+{
+    "P_L_status": true,
+    "DRI_L": 1.0,
+    "p99_ms": 5824.15,
+    "accuracy_drop": 0.004,
+    "theorem_6_1_bound": 0.0068,
+    "bsgs_mem_gib": 3.75,
+    "deterministic_seed": "0xDEADBEEF+0..99"
+}

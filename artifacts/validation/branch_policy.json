@@ -1,0 +1,30 @@
+{
+    "policy_version": "1.0",
+    "enforcement_level": "strict",
+    "rules": {
+        "require_pull_request": true,
+        "required_status_checks": {
+            "strict": true,
+            "contexts": [
+                "certify-compliance"
+            ]
+        },
+        "merge_conditions": {
+            "DRI": {
+                "operator": "==",
+                "value": 1.0,
+                "rejection_message": "MERGE BLOCKED: DRPQC Compliance requires discrete DRI == 1.0"
+            },
+            "schema_valid": {
+                "operator": "==",
+                "value": true,
+                "rejection_message": "MERGE BLOCKED: Telemetry schema drift detected"
+            },
+            "determinism_hash_mismatch": {
+                "operator": "==",
+                "value": false,
+                "rejection_message": "MERGE BLOCKED: Non-deterministic AE execution detected"
+            }
+        }
+    }
+}

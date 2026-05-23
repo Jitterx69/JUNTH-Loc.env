@@ -1,0 +1,1 @@
+{"iterations": 100, "success_rate": 1.0, "peak_ram_bytes": 1024, "time_us": {"keygen": 433, "encaps": 421, "decaps": 262}, "seed_trace": "0xDEADBEEF+0..99"}

@@ -1,0 +1,12 @@
+{
+    "target_fpga": "xc7a100tcsg324-1",
+    "cycle_count": 118450,
+    "ops_per_sec": 844.24,
+    "TRNG_words_per_bfly": 5,
+    "TRNG_reduction_pct": 35.0,
+    "masked_LUTs": 69859,
+    "masked_FFs": 40590,
+    "overhead_LUT_pct": 185.0,
+    "overhead_FF_pct": 120.0,
+    "compliance_passed": true
+}

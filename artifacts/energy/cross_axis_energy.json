@@ -1,0 +1,10 @@
+{
+    "L_E_coupling": {
+        "description": "GPU arithmetic intensity reduces energy-per-op by ~28% but elevates peak power",
+        "multiplier": -0.28
+    },
+    "E_P_coupling": {
+        "description": "DVFS voltage reduction compresses trace SNR, amplifying first-order leakage by 1.3x",
+        "multiplier": 1.3
+    }
+}

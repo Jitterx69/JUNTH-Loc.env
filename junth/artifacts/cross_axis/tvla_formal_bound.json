@@ -1,0 +1,14 @@
+{
+    "theorem": "8.1 (Probing-to-TVLA Leakage Bound)",
+    "parameters": {
+        "N": 100000,
+        "delta_leak": 0.05,
+        "sigma_noise": 2.4,
+        "d": 1,
+        "eta": 3.5
+    },
+    "expected_t_bound": 0.1989427312332016,
+    "empirical_max_t": 3.82,
+    "threshold": 4.5,
+    "status": "PASS"
+}

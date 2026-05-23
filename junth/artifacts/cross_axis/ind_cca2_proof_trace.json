@@ -1,0 +1,12 @@
+{
+    "theorem": "Theorem 11.1: IND-CCA2 Security Reduction",
+    "reduction_sequence": [
+        "Game 0: Real IND-CCA2 experiment",
+        "Game 1: Lazy sampling of Random Oracle",
+        "Game 2: Transition to OW-CPA with Fujisaki-Okamoto transform",
+        "Game 3: Reduction to Module-LWE distinguishing problem"
+    ],
+    "advantage_bound_equation": "Adv <= 2*q_G * Adv_MLWE + (2*q_H + q_G^2)/2^256 + delta_DFR + negl(lambda)",
+    "lattice_estimator_validation": true,
+    "status": "PASS"
+}

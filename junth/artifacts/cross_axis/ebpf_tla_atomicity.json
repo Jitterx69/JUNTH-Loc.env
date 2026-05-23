@@ -1,0 +1,10 @@
+{
+    "theorem": "9.1 (Migration Protocol Safety/Liveness)",
+    "tla_atomicity_assumptions_met": true,
+    "ebpf_kernel_mapping": {
+        "bpf_ringbuf_output": "lock-free_fifo",
+        "sync_rcu": "memory_barrier_enforced",
+        "sock_ops_cb": "atomic_interception"
+    },
+    "status": "PASS"
+}

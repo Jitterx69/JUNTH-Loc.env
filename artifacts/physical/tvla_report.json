@@ -1,0 +1,7 @@
+{
+    "num_traces": 100000,
+    "exclusion_rate_pct": 0.2,
+    "max_t_stat": 3.9262,
+    "tau_threshold": 4.5,
+    "tvla_passed": true
+}

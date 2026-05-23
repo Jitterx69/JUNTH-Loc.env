@@ -1,0 +1,36 @@
+(* Phase 5D: ProVerif Forward Secrecy Model *)
+(* //! FS_QUERY: attacker(k_hist) unreachable *)
+
+channel c_net.
+channel c_secure.
+
+type key.
+type nonce.
+
+(* Symmetric encryption *)
+fun senc(bitstring, key): bitstring.
+reduc forall m: bitstring, k: key; sdec(senc(m, k), k) = m.
+
+(* Cryptographic primitives *)
+free k_hist: key [private].
+free k_new: key [private].
+free secret_msg: bitstring [private].
+
+(* The attacker aims to retrieve historical keys after migration *)
+query attacker(k_hist).
+query attacker(secret_msg).
+
+(* Dolev-Yao Network Oracle *)
+let O_net() =
+    in(c_net, msg: bitstring);
+    out(c_net, msg).
+
+(* Migration Scope Restriction *)
+let P_old() =
+    out(c_net, senc(secret_msg, k_hist)).
+
+let P_new() =
+    out(c_net, senc(secret_msg, k_new)).
+
+process
+    (!O_net()) | (!P_old()) | (!P_new())

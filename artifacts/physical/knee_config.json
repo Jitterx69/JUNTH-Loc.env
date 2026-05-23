@@ -1,0 +1,10 @@
+{
+    "d_shares": 1,
+    "d_gadget": 2,
+    "f_clk_MHz": 120,
+    "eta_iso": 0.85,
+    "max_t": 4.25,
+    "lut_overhead_pct": 48.0,
+    "ff_overhead_pct": 32.0,
+    "throughput_ops_s": 985.0
+}

@@ -1,0 +1,9 @@
+{
+    "theorem": "7.1 (DVFS Adaptation Compliance)",
+    "sigma_E_mJ": 0.12,
+    "delta_drift": 0.009,
+    "delta_E": 0.040999999999999995,
+    "threshold": 0.05,
+    "symbolic_consistency": "PASS",
+    "status": "PASS"
+}

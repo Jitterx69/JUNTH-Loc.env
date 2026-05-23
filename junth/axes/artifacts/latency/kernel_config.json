@@ -1,0 +1,7 @@
+{
+    "fused_kernel": true,
+    "global_mem_reduction_pct": 28.4,
+    "smem_tile_kb": 48,
+    "bandwidth_gbps": 185.3,
+    "bandwidth_guard": "PASS"
+}

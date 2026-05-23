@@ -1,0 +1,2 @@
+platform,axis,config,run_idx,seed,M_peak_bytes,E_mean_mJ,encaps_cycles,lambda_bits,dfr_log2,P_M_status
+cpu,memory,default,0,0xDEADBEEF,48000,12.5,450000,130.5,-140,PASS

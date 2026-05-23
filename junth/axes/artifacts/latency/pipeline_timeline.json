@@ -1,0 +1,7 @@
+{
+    "status": "PASS_SM_UTILIZATION",
+    "iterations_measured": 100,
+    "gpu_busy_pct": 84.5,
+    "cpu_keygen_overlap": true,
+    "sync_stall_ms": 1.2
+}

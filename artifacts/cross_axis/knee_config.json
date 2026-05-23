@@ -1,0 +1,20 @@
+{
+    "x_knee": [
+        2,
+        128,
+        800,
+        900,
+        2,
+        0.05
+    ],
+    "telemetry": {
+        "M": 65000,
+        "L": 5500,
+        "E": 4.8,
+        "P": 3.8,
+        "A": 95
+    },
+    "DRI": 1.0,
+    "co_optimised_exclusive": true,
+    "pareto_points_extracted": 5
+}

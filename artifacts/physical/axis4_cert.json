@@ -1,0 +1,9 @@
+{
+    "P_S_status": true,
+    "DRI_P": 1.0,
+    "max_tvla": 4.25,
+    "lut_overhead": 48.0,
+    "throughput": 985.0,
+    "equiv_proof_depth": 128,
+    "deterministic_seed": "0xDEADBEEF+0..99"
+}

@@ -1,0 +1,10 @@
+{
+    "P_A_status": true,
+    "DRI_A": 1.0,
+    "delta_swap_p99": 49.93616251084544,
+    "teardowns": 0,
+    "rollback_ms": 284.1,
+    "TLA_safe": true,
+    "ProVerif_FS": true,
+    "deterministic_seed": "0xDEADBEEF+0..99"
+}

@@ -1,0 +1,60 @@
+JUNTH_Comprehensive_Technical_Treatise.pdf
+JUNTH_Engineering_Implementation_Guide.pdf
+DRPQC_Research_Roadmap.pdf
+
+# ACM CCS / Artifact Evaluation Ignored Files
+# -------------------------------------------
+# Do not publish sensitive configuration or credentials
+*.env
+.env*
+*.pem
+*.key
+keys/
+secrets/
+
+# IDE and AI Agent Metadata (Not relevant to AE)
+.vscode/
+.gemini/
+.idea/
+*.swp
+
+# Paper Drafts (Preserve double-blind anonymity)
+paper/
+drafts/
+*.tex
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+
+# Intermediate Build Caches & Language environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+target/
+*.o
+*.so
+
+# Raw / Unaggregated Telemetry (Massive side-channel traces)
+benchmarks/raw/
+*.trs
+*.npz
+*.npy
+*.pcap
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Temporary Visualization and Plotting Scripts (Not for public release)
+junth/pareto_energy_phys.py
+junth/pareto.py
+junth/requirements.txt
+junth/visualize_pareto_math.py
+junth/visualize_pareto_memory_latency.py

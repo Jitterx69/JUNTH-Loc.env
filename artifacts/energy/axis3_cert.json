@@ -1,0 +1,10 @@
+{
+    "P_E_status": true,
+    "DRI_E": 1.0,
+    "E_op_mJ": 63.1693,
+    "lambda_bits": 128,
+    "R2_fit": 0.9999999996479363,
+    "lambda_star": 147.35,
+    "delta_E_prob": 0.0207,
+    "deterministic_seed": "0xDEADBEEF+0..29"
+}

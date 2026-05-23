@@ -1,0 +1,2 @@
+platform,axis,config,run_idx,seed,E_mean_mJ,E_ci95,lambda_bits,pareto_optimal,delta_E,DRI_E,L_E_coupling,E_P_coupling
+sim_A72,Energy,nsga2_opt,0,0xDEADBEEF+0,63.1693,3.1585,128,True,0.0207,1.0,-0.28,1.3

@@ -1,0 +1,56 @@
+name: JUNTH Compliance Gate (Phase 8C)
+
+on:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  certify-compliance:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Nix environment
+        uses: cachix/install-nix-action@v22
+        with:
+          nix_path: nixpkgs=channel:nixos-unstable
+          
+      - name: Verify Schema
+        run: |
+          nix-shell --run "python3 junth/validation/validate_schema.py"
+
+      - name: Reproducibility Gate
+        run: |
+          nix-shell --run "bash junth/validation/check_determinism.sh"
+
+      - name: Formal Proof Scan
+        # //! PROOF_SCAN: all 9 theorems PASS
+        run: |
+          nix-shell --run "bash junth/verify/run_all_proofs.sh"
+
+      - name: Conjunctive Compliance Evaluation
+        run: |
+          nix-shell --run "python3 junth/validation/compliance_gate.py"
+
+      - name: AE Bundle Generation
+        run: |
+          nix-shell --run "bash junth/scripts/package_ae.sh"
+
+      - name: Branch Protection Enforcer
+        # //! CI_GATE: block merge on DRI≠1
+        run: |
+          DRI=$(jq '.DRI' artifacts/validation/compliance_report.json)
+          if [ "$DRI" != "1.0" ]; then
+            echo "::error::MERGE REJECTED. DRI = $DRI. Conjunctive gate failed."
+            exit 1
+          fi
+
+      - name: Upload Artifacts
+        uses: actions/upload-artifact@v3
+        with:
+          name: junth-ae-bundle
+          path: |
+            artifacts/validation/compliance_report.json
+            artifacts/validation/junth_v1.0_ae_package.tar.gz

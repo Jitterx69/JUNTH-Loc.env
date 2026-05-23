@@ -1,0 +1,7 @@
+{
+    "target": "ExpandA",
+    "traces_aligned": 99800,
+    "coverage_pct": 99.8,
+    "max_drift_samples": 1,
+    "status": "PASS"
+}

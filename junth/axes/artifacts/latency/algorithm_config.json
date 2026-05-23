@@ -1,0 +1,7 @@
+{
+    "n_half": 32768,
+    "m_baby_steps": 256,
+    "total_rotations": 512,
+    "memory_overhead_gb": 3.75,
+    "status": "A100_HBM_COMPLIANT"
+}
